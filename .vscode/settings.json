@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "*.rh": "cpp",
+        "audio.h": "c",
+        "stdio.h": "c",
+        "fmod_common.h": "c",
+        "cprocessing.h": "c",
+        "skutil.h": "c",
+        "trapsystem.h": "c",
+        "physics.h": "c",
+        "types.h": "c"
+    }
+}
